@@ -69,6 +69,7 @@ class IntranetAppMaqual implements IntranetAppInterface, ProvidesBackgroundActiv
                 description: 'Eine Qualifizierung wartet auf Ihre Zustimmung oder die Budgetprüfung.',
                 mandatory: true,
                 defaultChannels: ['inbox', 'mail'],
+                requiredChannels: ['mail'],
             ),
             new NotificationTypeDefinition(
                 key: 'maqual.entscheidung',
@@ -88,6 +89,7 @@ class IntranetAppMaqual implements IntranetAppInterface, ProvidesBackgroundActiv
                 description: 'Anmeldung, Teilnahmebestätigung, Bewertung oder Evaluierung ist fällig.',
                 mandatory: true,
                 defaultChannels: ['inbox', 'mail'],
+                requiredChannels: ['mail'],
             ),
             new NotificationTypeDefinition(
                 key: 'maqual.nicht_teilgenommen',
@@ -97,6 +99,7 @@ class IntranetAppMaqual implements IntranetAppInterface, ProvidesBackgroundActiv
                 description: 'Eine Person hat an einer Qualifizierung nicht teilgenommen.',
                 mandatory: true,
                 defaultChannels: ['inbox', 'mail'],
+                requiredChannels: ['mail'],
             ),
         ];
     }
